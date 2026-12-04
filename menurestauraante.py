@@ -1,6 +1,6 @@
 """MENU Y PEDIDOS,CONTROL VENTAS DE UN RESTAURANTE."""
 """Nombre del estudiante : Juan MIguel Blanco Diaz """
-"""Grupo Numero : 213022A_2204"""
+"""Grupo Numero : 213022A_22_66"""
 """Codidigo Fuente: Autoria Propia"""
 """Programa : Ingenieria en Inteligencia Artificial y Ciencia de Datos"""
 """==============================================================================
